@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150"><title>Key numbers</title>
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#d4d1c7"/></pattern></defs>
+<rect x="5" y="5" width="990" height="140" rx="18" fill="#141a16"/>
+<rect x="1" y="1" width="990" height="140" rx="18" fill="#f7f6f2" stroke="#141a16" stroke-width="2"/>
+<rect x="2" y="2" width="988" height="138" rx="17" fill="url(#dots)"/>
+<style>.n{animation:p .8s ease-out both}@keyframes p{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}</style><g class="n" style="animation-delay:0.0s;transform-origin:132px 70px">
+<rect x="25" y="25" width="220" height="100" rx="14" fill="#141a16"/><rect x="22" y="22" width="220" height="100" rx="14" fill="#ffffff" stroke="#141a16" stroke-width="2"/>
+<text x="42" y="74" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#1f6b3f">7<tspan font-size="17" fill="#141a16" dx="6">years</tspan></text>
+<text x="42" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#4d5650">software engineering</text></g><g class="n" style="animation-delay:0.12s;transform-origin:374px 70px">
+<rect x="267" y="25" width="220" height="100" rx="14" fill="#141a16"/><rect x="264" y="22" width="220" height="100" rx="14" fill="#ffffff" stroke="#141a16" stroke-width="2"/>
+<text x="284" y="74" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#1f6b3f">~450<tspan font-size="17" fill="#141a16" dx="6">routes</tspan></text>
+<text x="284" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#4d5650">API gateway I designed</text></g><g class="n" style="animation-delay:0.24s;transform-origin:616px 70px">
+<rect x="509" y="25" width="220" height="100" rx="14" fill="#141a16"/><rect x="506" y="22" width="220" height="100" rx="14" fill="#ffffff" stroke="#141a16" stroke-width="2"/>
+<text x="526" y="74" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#1f6b3f">6+<tspan font-size="17" fill="#141a16" dx="6">partners</tspan></text>
+<text x="526" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#4d5650">insurer · payment · K24</text></g><g class="n" style="animation-delay:0.36s;transform-origin:858px 70px">
+<rect x="751" y="25" width="220" height="100" rx="14" fill="#141a16"/><rect x="748" y="22" width="220" height="100" rx="14" fill="#ffffff" stroke="#141a16" stroke-width="2"/>
+<text x="768" y="74" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#1f6b3f">6<tspan font-size="17" fill="#141a16" dx="6">devs</tspan></text>
+<text x="768" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#4d5650">coordinated as IT lead</text></g></svg>

@@ -1,25 +1,81 @@
-### Hi, I'm Imam 👋
+<a href="https://iamfirmansyah.github.io"><img src="assets/header.svg" alt="Imam Firmansyah — Lead Backend Engineer, open to work from January 2027" width="100%"/></a>
 
-**Lead Backend Engineer** · 7 years · healthtech, insurance & payments · Bogor, Indonesia
+<p align="center">
+  <a href="https://iamfirmansyah.github.io"><img src="https://img.shields.io/badge/▶_Interactive_portfolio-1f6b3f?style=for-the-badge" alt="Interactive portfolio"/></a>
+  <a href="https://iamfirmansyah.github.io/Imam-Firmansyah-CV.pdf"><img src="https://img.shields.io/badge/↓_CV_PDF-141a16?style=for-the-badge" alt="CV PDF"/></a>
+  <a href="https://linkedin.com/in/iam-fireman"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:imamfirmansyah724@gmail.com"><img src="https://img.shields.io/badge/Email_me-c5221f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-I lead the backend at **[YesDok](https://yesdok.com)**, an Indonesian telemedicine platform (video & chat consultations, insurance-covered care, medicine delivery). I design APIs and architecture, own our integrations with insurers and payment gateways, keep production running, and coordinate a team of 6 developers.
+<img src="assets/stats.svg" alt="7 years, ~450 routes in the API gateway I designed, 6+ partner integrations, 6 developers coordinated" width="100%"/>
 
-> 🟢 **Open to Senior / Lead Backend roles from January 2027** · Jakarta hybrid or remote (incl. international)
+### 🩺 I build the backend behind a telemedicine platform
 
-[![Portfolio](https://img.shields.io/badge/Interactive_portfolio-1f6b3f?style=flat-square&logo=googlechrome&logoColor=white)](https://iamfirmansyah.github.io)
-[![CV](https://img.shields.io/badge/CV_(PDF)-141a16?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://iamfirmansyah.github.io/Imam-Firmansyah-CV.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/iam-fireman)
-[![Email](https://img.shields.io/badge/imamfirmansyah724@gmail.com-c5221f?style=flat-square&logo=gmail&logoColor=white)](mailto:imamfirmansyah724@gmail.com)
+At **[YesDok](https://yesdok.com)** patients see doctors by video and chat, insurers cover it, and medicine gets delivered. I lead the backend: **APIs and architecture**, **insurer & payment integrations**, **production**, and a **team of 6**.
 
----
+<a href="https://iamfirmansyah.github.io"><img src="assets/architecture.svg" alt="Animated diagram: one consultation travelling through YesDok's V5 architecture" width="100%"/></a>
+<p align="center"><sub>☝️ the dot is one consultation going through the system · <a href="https://iamfirmansyah.github.io">click every box on the live version</a></sub></p>
 
-#### 🏗️ What I've worked on at YesDok
+### ✅ Things I've worked on
 
-- **API Gateway v4** (~450 routes, ~15 services), designed and built by me
-- **V5 modular monolith** on Bun + Hono + TypeScript, migrated route by route with ADRs; I maintain it now
-- **Integrations:** Mandiri InHealth (FitAja), IFG ONE, DOKU, Midtrans, K24, OneSignal, with HMAC-SHA512 signing and AES-256 + RSA encryption
-- **Features:** AI eye scan for cataract detection, video call & chat, payment gateway, database replication, VivaMedika web video, specialist & GP doctor system, internal monitoring
-- **Operations & people:** led recovery from a ransomware incident; led 3 engineers, now coordinate 6 across backend, web and QA; cover PM/BA work
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Architecture**
+- 🏗️ API Gateway v4 · ~450 routes, ~15 services *(designed & built)*
+- 🧱 V5 modular monolith · Bun, Hono, TypeScript *(maintain it now)*
+- 🗄️ Database replication
+
+**Integrations**
+- 🛡️ Mandiri InHealth · IFG ONE *(HMAC-SHA512, AES-256 + RSA)*
+- 💳 DOKU · Midtrans
+- 💊 K24 · 🔔 OneSignal · 🎥 VivaMedika
+
+</td>
+<td width="50%" valign="top">
+
+**Features**
+- 👁️ AI eye scan for cataract detection
+- 📹 Video call & chat system
+- 🩺 Specialist & GP doctor system
+- 📈 Internal monitoring system
+
+**Beyond code**
+- 🚨 Led recovery from a ransomware incident
+- 👥 Led 3 engineers → coordinate 6 (BE, web, QA)
+- 📋 PM/BA work: partners, specs, contracts
+
+</td>
+</tr>
+</table>
+
+### 🚀 Side projects
+
+<table>
+<tr>
+<td><a href="https://yukpuncak.com"><img src="assets/proj-yukpuncak.svg" alt="YukPuncak" width="100%"/></a></td>
+<td><a href="https://finance-private.vercel.app/dashboard"><img src="assets/proj-wealthwise.svg" alt="WealthWise" width="100%"/></a></td>
+</tr>
+<tr>
+<td><img src="assets/proj-xauusd.svg" alt="XAUUSD trading analytics (private)" width="100%"/></td>
+<td><a href="https://github.com/iamfirmansyah?tab=repositories"><img src="assets/proj-java.svg" alt="Spring Boot vs Quarkus" width="100%"/></a></td>
+</tr>
+</table>
+
+### 🧰 Stack
+
+**In production**<br/>
+<img src="https://skillicons.dev/icons?i=php,laravel,ts,bun,nodejs,nestjs,go,mysql,postgres,mongodb,redis,nginx,docker,linux,git&perline=15" alt="PHP, Laravel, TypeScript, Bun, Node.js, NestJS, Go, MySQL, PostgreSQL, MongoDB, Redis, Nginx, Docker, Linux, Git"/>
+
+**Learning now**<br/>
+<img src="https://skillicons.dev/icons?i=java,spring,kafka,kubernetes,aws,python" alt="Java, Spring, Kafka, Kubernetes, AWS, Python"/>
+
+<details>
+<summary><b>🔍 Deep dive: why we moved from V4 to V5</b> (click)</summary>
+<br/>
+
+The V4 services looked like microservices, but **68–88% of their tables were shared** in one MySQL: a distributed monolith. V5 puts everything in one modular codebase where each module owns its tables, migrated route by route so apps and partners never changed URLs.
 
 ```mermaid
 flowchart LR
@@ -33,24 +89,15 @@ flowchart LR
   end
   V4 -- "strangler waves W0 → W4" --> V5
 ```
+</details>
 
-👉 Click through the full system on my **[interactive portfolio](https://iamfirmansyah.github.io)**.
+<details>
+<summary><b>🧭 How I work</b> (click)</summary>
+<br/>
 
----
+- **Decide on paper first:** one ADR per significant decision.
+- **Don't break clients:** old endpoints keep working; new behaviour gets a new route.
+- **AI with guardrails:** agentic coding with Claude Code, and nothing merges until lint, types and tests are green.
+</details>
 
-#### 🧰 Stack
-
-| | |
-|---|---|
-| **In production** | PHP · Laravel · Lumen · TypeScript · Bun · Hono · NestJS · Node.js · Go · MySQL · PostgreSQL · MongoDB · Redis/Valkey · BullMQ · Socket.IO · LiveKit · Nginx · Docker · Sentry |
-| **Learning now** | Java 21 · Spring Boot · Quarkus · Kafka · Kubernetes · ArgoCD · AWS |
-| **How I work** | ADR per decision · don't break existing clients · agentic coding with Claude Code, with lint, types and tests green before merge |
-
-#### 🚀 Side projects
-
-- **[YukPuncak](https://yukpuncak.com)**: villa booking for the Puncak area, web + iOS/Android (Next.js)
-- **[WealthWise](https://finance-private.vercel.app/dashboard)**: personal finance & wealth management PWA (Next.js, MongoDB, Vercel)
-- **XAUUSD trading analytics** (private): 24/7 Python engine, Claude API analysis, MetaTrader 5 execution, Telegram alerts
-- **Spring Boot vs Quarkus**: the same REST API in two Java frameworks with the same test suite
-
-<sub>"Mulai aja dulu." — just start.</sub>
+<p align="center"><sub>Bogor, Indonesia · open to Senior / Lead Backend roles from <b>January 2027</b> · Jakarta hybrid or remote · <i>"Mulai aja dulu."</i></sub></p>

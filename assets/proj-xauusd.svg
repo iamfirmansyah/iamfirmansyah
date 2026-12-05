@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="210" viewBox="0 0 490 210"><title>XAUUSD analytics</title>
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#d4d1c7"/></pattern></defs>
+<rect x="5" y="5" width="480" height="200" rx="18" fill="#141a16"/>
+<rect x="1" y="1" width="480" height="200" rx="18" fill="#f7f6f2" stroke="#141a16" stroke-width="2"/>
+<rect x="2" y="2" width="478" height="198" rx="17" fill="url(#dots)"/>
+<text x="28" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#b86e12" letter-spacing="1">AI SYSTEM · PRIVATE</text>
+<text x="28" y="84" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#141a16">XAUUSD analytics</text>
+<text x="28" y="114" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#4d5650">24/7 gold analytics: Python engine,</text>
+<text x="28" y="136" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#4d5650">Claude API analysis, MT5 execution.</text>
+<line x1="28" y1="158" x2="452" y2="158" stroke="#dcd9d0" stroke-dasharray="4 4"/>
+<text x="28" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#868e88">Python · Claude · MT5 · SQLite</text>
+<text x="452" y="182" text-anchor="end" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f6b3f">on request →</text></svg>
