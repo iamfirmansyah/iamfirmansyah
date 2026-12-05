@@ -5,6 +5,7 @@
   <a href="https://iamfirmansyah.github.io/Imam-Firmansyah-CV.pdf"><img src="https://img.shields.io/badge/↓_CV_PDF-141a16?style=for-the-badge" alt="CV PDF"/></a>
   <a href="https://linkedin.com/in/iam-fireman"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:imamfirmansyah724@gmail.com"><img src="https://img.shields.io/badge/Email_me-c5221f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://wa.me/6281210693437"><img src="https://img.shields.io/badge/WhatsApp_0812--1069--3437-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp +62 812-1069-3437"/></a>
 </p>
 
 <img src="assets/stats.svg" alt="7 years, ~450 routes in the API gateway I designed, 6+ partner integrations, 6 developers coordinated" width="100%"/>
@@ -100,4 +101,4 @@ flowchart LR
 - **AI with guardrails:** agentic coding with Claude Code, and nothing merges until lint, types and tests are green.
 </details>
 
-<p align="center"><sub>Bogor, Indonesia · open to Senior / Lead Backend roles from <b>January 2027</b> · Jakarta hybrid or remote · <i>"Mulai aja dulu."</i></sub></p>
+<p align="center"><sub>Bogor, Indonesia · open to Senior / Lead Backend roles from <b>January 2027</b> · Jakarta hybrid or remote · 📱 +62 812-1069-3437 · <i>"Mulai aja dulu."</i></sub></p>
