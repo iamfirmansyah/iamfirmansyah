@@ -55,7 +55,7 @@ At **[YesDok](https://yesdok.com)** patients see doctors by video and chat, insu
 
 <table>
 <tr>
-<td><a href="https://yukpuncak.com"><img src="assets/proj-yukpuncak.svg" alt="YukPuncak" width="100%"/></a></td>
+<td><a href="https://yukpuncak.com"><img src="assets/proj-yukpuncak.svg" alt="YukPuncak — Founder &amp; Product Manager" width="100%"/></a></td>
 <td><a href="https://finance-private.vercel.app/dashboard"><img src="assets/proj-wealthwise.svg" alt="WealthWise" width="100%"/></a></td>
 </tr>
 <tr>
