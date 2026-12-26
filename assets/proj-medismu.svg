@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="236" viewBox="0 0 1000 236"><title>MedisMu</title>
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#d4d1c7"/></pattern></defs>
+<rect x="5" y="5" width="990" height="226" rx="18" fill="#141a16"/>
+<rect x="1" y="1" width="990" height="226" rx="18" fill="#f7f6f2" stroke="#141a16" stroke-width="2"/>
+<rect x="2" y="2" width="988" height="224" rx="17" fill="url(#dots)"/>
+<text x="28" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#b86e12" letter-spacing="1">SOFTWARE ARCHITECT · FULL-STACK LEAD</text>
+<text x="28" y="84" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#141a16">MedisMu</text>
+<text x="28" y="114" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#4d5650">Telemedicine as a health benefit for employees and their families: patient, doctor, HR and admin portals.</text>
+<text x="28" y="138" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#4d5650">Modular monolith · booking rules enforced in the database · race conditions and a deadlock fixed.</text>
+<text x="28" y="162" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#4d5650">23 small releases in 5 days, backed by 620+ automated tests.</text>
+<line x1="28" y1="184" x2="962" y2="184" stroke="#dcd9d0" stroke-dasharray="4 4"/>
+<text x="28" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#868e88">Next.js · React · TypeScript · PostgreSQL · WebRTC</text>
+<text x="962" y="208" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f6b3f" text-anchor="end">medismu.com →</text></svg>

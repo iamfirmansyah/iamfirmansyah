@@ -51,9 +51,12 @@ At **[YesDok](https://yesdok.com)** patients see doctors by video and chat, insu
 </tr>
 </table>
 
-### 🚀 Side projects
+### 🚀 Projects
 
 <table>
+<tr>
+<td colspan="2"><a href="https://medismu.com"><img src="assets/proj-medismu.svg" alt="MedisMu: Software Architect &amp; Full-Stack Lead. Telemedicine and employee health benefits, Next.js and PostgreSQL" width="100%"/></a></td>
+</tr>
 <tr>
 <td><a href="https://yukpuncak.com"><img src="assets/proj-yukpuncak.svg" alt="YukPuncak — Founder &amp; Product Manager" width="100%"/></a></td>
 <td><a href="https://finance-private.vercel.app/dashboard"><img src="assets/proj-wealthwise.svg" alt="WealthWise" width="100%"/></a></td>
@@ -67,7 +70,7 @@ At **[YesDok](https://yesdok.com)** patients see doctors by video and chat, insu
 ### 🧰 Stack
 
 **In production**<br/>
-<img src="https://skillicons.dev/icons?i=php,laravel,ts,bun,nodejs,nestjs,go,mysql,postgres,mongodb,redis,nginx,docker,linux,git&perline=15" alt="PHP, Laravel, TypeScript, Bun, Node.js, NestJS, Go, MySQL, PostgreSQL, MongoDB, Redis, Nginx, Docker, Linux, Git"/>
+<img src="https://skillicons.dev/icons?i=php,laravel,ts,react,nextjs,vue,bun,nodejs,nestjs,go,mysql,postgres,mongodb,redis,nginx,docker,linux,git&perline=15" alt="PHP, Laravel, TypeScript, React, Next.js, Vue.js, Bun, Node.js, NestJS, Go, MySQL, PostgreSQL, MongoDB, Redis, Nginx, Docker, Linux, Git"/>
 
 **Learning now**<br/>
 <img src="https://skillicons.dev/icons?i=java,spring,kafka,kubernetes,aws,python" alt="Java, Spring, Kafka, Kubernetes, AWS, Python"/>
